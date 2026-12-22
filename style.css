@@ -1,0 +1,19 @@
+body {
+  font-family: sans-serif;
+  background: #fdf6ec;
+  color: #2b2b2b;
+}
+
+main {
+  max-width: 600px;
+  margin: 60px auto;
+}
+h1	{
+  color: blue;
+}
+a {
+  text-decoration: none;
+}
+a:hover {
+  color: orange;
+}
